@@ -13,6 +13,14 @@ map("n", "<leader>e", "<cmd>Explore<CR>", {
     desc = "Open file explorer",
 })
 
+map("n", "<leader>r", "<cmd>Rexplore<CR>", {
+    desc = "Open file explorer",
+})
+
+map("n", "<leader>t", "<cmd>Texplore<CR>", {
+    desc = "Open file explorer",
+})
+
 -- FZF
 map("n", "<leader>f", "<cmd>FZF<CR>", {
     desc = "Search files from home",

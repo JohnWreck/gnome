@@ -29,7 +29,7 @@ unset rc
 export EDITOR=/usr/bin/nvim
 export LESS='--mouse -FRX'
 export FZF_DEFAULT_OPTS='--walker=file,dir --info=inline-right --highlight-line --border=rounded --reverse'
-export NNN_TRASH=1
+#export NNN_TRASH=1
 export NNN_FCOLORS='6C8E6D6C00AF6DF4A7AC8EA7'
 export NNN_COLORS='#0a0a0a0a'
 export GNOME_SHELL_SLOWDOWN_FACTOR=0.6

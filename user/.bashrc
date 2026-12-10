@@ -43,6 +43,7 @@ export FZF_DEFAULT_COMMAND='fd --type f --hidden . $HOME \
     --exclude .mozilla \
     --exclude .npm \
     --exclude .ssh \
+    --exclude .local \
     --exclude .ansible \
     --exclude .SteamCloud \
     --exclude Steam'
